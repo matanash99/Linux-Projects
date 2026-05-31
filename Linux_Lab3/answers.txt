@@ -1,0 +1,45 @@
+Runs:
+
+6.
+Matan Ashkenazi 209756188
+Matan Ashkenazi 209756188
+
+7.
+Matan Ashkenazi
+Omri and Itamar
+
+8.
+foo1.dat foo2.g
+
+9.
+foo2.g boo3.gt6
+
+10.
+foo1.dat foo2.g boo3.gt6
+
+13.
+Matan Ashkenazi 209756188
+Yes it is identical
+
+17.
+mkdir Lab3
+cd Lab3
+mkdir TryDir
+cd TryDir
+touch foo1.dat foo2.g boo3.gt6 boo
+
+18.
+ls *[0-9]*
+cp foo1.dat newFoo
+cat newFoo
+mv newFoo Foo2
+mv Foo2 ..
+
+
+19.
+touch foo1.dat foo2.g boo3.gt6 boo
+pico foo1.dat
+pico foo2.g
+
+20.
+Itamar and Omri

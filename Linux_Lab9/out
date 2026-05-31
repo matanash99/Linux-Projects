@@ -1,0 +1,8 @@
+    PID TTY          TIME CMD
+    660 pts/4    00:00:00 bash
+   2511 pts/4    00:00:00 long.sh
+   3141 pts/4    00:00:00 sleep
+   3143 pts/4    00:00:00 ps
+    PID TTY          TIME CMD
+    660 pts/4    00:00:00 bash
+   3405 pts/4    00:00:00 ps

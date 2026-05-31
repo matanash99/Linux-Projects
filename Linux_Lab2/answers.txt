@@ -1,0 +1,3 @@
+The timestamp has been modified
+The difference is now the location of OLDPWD has been printed.
+Blank, because the variable is not set.
